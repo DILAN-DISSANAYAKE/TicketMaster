@@ -3,7 +3,7 @@ package edu.icet.model.entity;
 import edu.icet.model.enums.BookingStatus;
 import jakarta.persistence.*;
 import lombok.*;
-import org.apache.catalina.User;
+
 
 @Getter
 @Setter
@@ -17,7 +17,7 @@ public class Bookings {
 
     @ManyToOne
     @JoinColumn(name = "user_id")
-    private User user;
+    private Users user;
 
     @OneToOne
     @JoinColumn(name = "seat_id")
