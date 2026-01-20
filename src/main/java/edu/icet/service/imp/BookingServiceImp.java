@@ -31,7 +31,7 @@ public class BookingServiceImp implements BookingService {
 
     @Override
     @Transactional
-    @AuditFailure // Spring AOP Audit Shadow [cite: 38, 42, 44]
+    @AuditFailure
     public BookingResponseDTO confirmBooking(BookingRequestDTO request) {
         Seats seat = seatsRepository.findByIdWithLock(request.getSeatId())
                 .orElseThrow(() -> new RuntimeException("Seat not found"));
