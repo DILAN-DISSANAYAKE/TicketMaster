@@ -13,7 +13,6 @@ import java.util.UUID;
 @Aspect
 @Component
 @RequiredArgsConstructor
-
 public class AuditShadow {
 
     private final AuditLogRepository auditLogRepository;
