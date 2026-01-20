@@ -1,7 +1,13 @@
 package edu.icet.exception;
 
-public class SeatLockedException extends RuntimeException{
-    SeatLockedException (String message){
+import lombok.Getter;
+
+@Getter
+public class SeatLockedException extends RuntimeException {
+    private final long remainingSeconds;
+
+    public SeatLockedException(String message, long remainingSeconds) {
         super(message);
+        this.remainingSeconds = remainingSeconds;
     }
 }
